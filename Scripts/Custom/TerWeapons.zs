@@ -83,7 +83,7 @@ class TerMauser : ClassicWeapon
 {
 	Default
 	{
-		Inventory.Icon "T018T0"; // status-bar picture: the shipped VGAGRAPH.TER has none for TER's new guns, so its pickup sprite
+		Inventory.Icon "T018T0"; // pickup sprite, for the TC's other HUDs; the classic bar draws VGAGRAPH 135-140
 		AttackSound "ter/atkrifle1";
 		Tag "Mauser";
 		Inventory.PickupSound "ter/getmachine";
@@ -114,7 +114,7 @@ class TerSTG44 : ClassicWeapon
 {
 	Default
 	{
-		Inventory.Icon "T018U0"; // status-bar picture: the shipped VGAGRAPH.TER has none for TER's new guns, so its pickup sprite
+		Inventory.Icon "T018U0"; // pickup sprite, for the TC's other HUDs; the classic bar draws VGAGRAPH 135-140
 		AttackSound "ter/atkrifle2";
 		Tag "STG44";
 		Inventory.PickupSound "ter/getmachine";
@@ -145,7 +145,7 @@ class TerSten : ClassicWeapon
 {
 	Default
 	{
-		Inventory.Icon "T018S0"; // status-bar picture: the shipped VGAGRAPH.TER has none for TER's new guns, so its pickup sprite
+		Inventory.Icon "T018S0"; // pickup sprite, for the TC's other HUDs; the classic bar draws VGAGRAPH 135-140
 		AttackSound "ter/atksten";
 		Tag "Silenced Sten";
 		Inventory.PickupSound "ter/getmachine";
@@ -205,7 +205,7 @@ class TerMissileLauncher : ClassicWeapon
 {
 	Default
 	{
-		Inventory.Icon "T019A0"; // status-bar picture: the shipped VGAGRAPH.TER has none for TER's new guns, so its pickup sprite
+		Inventory.Icon "T019A0"; // pickup sprite, for the TC's other HUDs; the classic bar draws VGAGRAPH 135-140
 		Tag "Missile Launcher";
 		Inventory.PickupSound "ter/gotmlauncher";
 		Weapon.AmmoType "TerMissiles";
@@ -236,7 +236,7 @@ class TerFlamethrower : ClassicWeapon
 {
 	Default
 	{
-		Inventory.Icon "T019E0"; // status-bar picture: the shipped VGAGRAPH.TER has none for TER's new guns, so its pickup sprite
+		Inventory.Icon "T019E0"; // pickup sprite, for the TC's other HUDs; the classic bar draws VGAGRAPH 135-140
 		Tag "Flamethrower";
 		Inventory.PickupSound "ter/getgatling";
 		Weapon.AmmoType "TerOil";
@@ -265,7 +265,7 @@ class TerLightningGun : ClassicWeapon
 {
 	Default
 	{
-		Inventory.Icon "T019C0"; // status-bar picture: the shipped VGAGRAPH.TER has none for TER's new guns, so its pickup sprite
+		Inventory.Icon "T019C0"; // pickup sprite, for the TC's other HUDs; the classic bar draws VGAGRAPH 135-140
 		Tag "Lightning Gun";
 		Inventory.PickupSound "ter/getlightning";
 		Weapon.AmmoType "TerBatteries";

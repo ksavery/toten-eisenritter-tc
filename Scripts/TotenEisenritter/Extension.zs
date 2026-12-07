@@ -67,6 +67,7 @@ class TotenEisenritterExtension : GameExtension
 		int pic = 0;
 		switch (Name(name))
 		{
+			case 'M_MENU': // the main menu's heading (MenuDef StripTitle "M_Menu")
 			case 'M_OPTIONS': pic = 10; break;
 			case 'M_SEL1': pic = 11; break;
 			case 'M_SEL2': pic = 12; break;
@@ -227,7 +228,19 @@ class TotenEisenritterExtension : GameExtension
 	{
 		ParsedMap pm = MapHandler.GetCurrentMap();
 		if (!pm || !TotenEisenritterGame.IsGame(pm.extension)) { return false; }
-		return WolfModStatusBar.Draw(sb, "TERV", TotenEisenritterGame.SlotOf(pm) + 1, // DrawLevel: mapon+1, 1-60
-			 points, lives, 5, 7, 14, 2);
+		// prjtoteisensdlsrc wl_agent.cpp: DrawScore 5,16 (7 digits), DrawLives 14,16 (2),
+		// DrawAmmo 27,16 (3 digits; the knife shows 0), DrawWeapon 32,8 with TER's own
+		// pictures for its new guns, DrawKeys adds the rusty (142) and iron (143) keys at 38
+		PlayerInfo player = sb.CPlayer;
+		Weapon w = player ? player.ReadyWeapon : null;
+		int pic = w is "TerMauser" ? 135 : w is "TerSTG44" ? 136 : w is "TerMissileLauncher" ? 137 :
+			w is "TerFlamethrower" ? 138 : w is "TerLightningGun" ? 139 : w is "TerSten" ? 140 : -1;
+		if (!WolfModStatusBar.Draw(sb, "TERV", TotenEisenritterGame.SlotOf(pm) + 1, // DrawLevel: mapon+1, 1-60
+			 points, lives, 5, 7, 14, 2, weaponpic: pic, ammowidth: 3)) { return false; }
+		Actor mo = player.mo;
+		if (w is "WolfKnife") { WolfModStatusBar.Number(sb, "TERV", 27, 3, 0); }
+		WolfModStatusBar.Pic(sb, "TERV", mo.FindInventory("TerBronzeKey", true) ? 142 : 95, 304, 4);
+		WolfModStatusBar.Pic(sb, "TERV", mo.FindInventory("TerIronKey", true) ? 143 : 95, 304, 20);
+		return true;
 	}
 }

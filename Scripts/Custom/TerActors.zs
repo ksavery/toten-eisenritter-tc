@@ -14,6 +14,13 @@ class TerSolidStatic : Actor
 	Default { Radius 24; Height 64; +SOLID; }
 }
 
+// statinfo entries TER changed from Wolf3D's: the stock actor for each object number
+// has the wrong blocking (and 63 is a lamp in TER). Sprites are the stock ones, which
+// the graphic map fills with TER's pictures.
+class TerGibsStatic : TerSolidStatic { States { Spawn: POT1 A -1; Stop; } }
+class TerPotsStatic : TerSolidStatic { States { Spawn: POT2 A -1; Stop; } }
+class TerRedLight : RedCeilingLight { States { Spawn: POB3 A -1; Stop; } } // lit like the TC's ceiling lights
+
 class TerDecorStatic : Actor
 {
 	Default { +NOINTERACTION; }
