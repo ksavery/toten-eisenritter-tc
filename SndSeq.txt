@@ -1,0 +1,26 @@
+// Project: Toten Eisenritter (TER) door and pushwall sound sequences.
+
+:TERDOOROPEN
+	Volume 127
+	PlayUntilDone ter/opendoor
+	NoStopCutoff
+end
+
+:TERDOORCLOSE
+	Volume 127
+	PlayUntilDone ter/closedoor
+	NoStopCutoff
+end
+
+[TERDOOR
+	Door 11
+	0 TERDOOROPEN
+	1 TERDOORCLOSE
+]
+
+:TERPUSHWALL
+	Door 12
+	Volume 127
+	PlayUntilDone ter/pushwall
+	NoStopCutoff
+end

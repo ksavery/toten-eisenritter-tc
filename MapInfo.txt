@@ -1,0 +1,78 @@
+gameinfo
+{
+	AddEventHandlers = "WolfModDefaults", "WolfModProjectiles", "WolfModBlockMarkers", "TerRules", "TotenEisenritterLights", "WolfModSmokeTest"
+	StatScreen_Single = "WolfModStats"
+	StatScreen_Coop = "WolfModStats"
+	StatScreen_DM = "WolfModStats"
+}
+
+defaultmap
+{
+	NoCrouch
+	NoJump
+	No_Grinding_Polyobj
+	Cluster = -1
+	sky1 = "CEILING"
+}
+
+// Project: Toten Eisenritter — 60 levels (GAMEMAPS.TER slots 0..59)
+map TERL01 "Arctic Mountain" { levelnum = 9001 next = TERL02 par = 150 music = "Music/TERMUS18.wlf" }
+map TERL02 "Snow Cliffs" { levelnum = 9002 next = TERL03 par = 150 music = "Music/TERMUS20.wlf" }
+map TERL03 "Snowy Maze" { levelnum = 9003 next = TERL04 par = 150 music = "Music/TERMUS27.wlf" }
+map TERL04 "Ice Cave" { levelnum = 9004 next = TERL05 par = 150 music = "Music/TERMUS29.wlf" }
+map TERL05 "Super Soldier 1" { levelnum = 9005 next = TERL06 par = 150 music = "Music/TERMUS02.wlf" }
+map TERL06 "Headquaters" { levelnum = 9006 next = TERL07 par = 150 music = "Music/TERMUS04.wlf" }
+map TERL07 "Wooden Hall" { levelnum = 9007 next = TERL08 par = 150 music = "Music/TERMUS15.wlf" }
+map TERL08 "Lab Entrance" { levelnum = 9008 next = TERL09 par = 150 music = "Music/TERMUS07.wlf" }
+map TERL09 "Genetic Labs" { levelnum = 9009 next = TERL10 par = 150 music = "Music/TERMUS08.wlf" }
+map TERL10 "Giant Cyborg" { levelnum = 9010 next = TERL11 par = 150 music = "Music/TERMUS06.wlf" }
+map TERL11 "Lab Dungeons" { levelnum = 9011 next = TERL12 par = 150 music = "Music/TERMUS26.wlf" }
+map TERL12 "Labs 1" { levelnum = 9012 next = TERL13 par = 150 music = "Music/TERMUS09.wlf" }
+map TERL13 "Labs 2" { levelnum = 9013 next = TERL14 par = 150 music = "Music/TERMUS13.wlf" }
+map TERL14 "Labs 3" { levelnum = 9014 next = TERL15 par = 150 music = "Music/TERMUS25.wlf" }
+map TERL15 "Labs 4" { levelnum = 9015 next = TERL16 par = 150 music = "Music/TERMUS10.wlf" }
+map TERL16 "Iron Chamber" { levelnum = 9016 next = TERL17 par = 150 music = "Music/TERMUS22.wlf" }
+map TERL17 "Overkill" { levelnum = 9017 next = TERL18 par = 150 music = "Music/TERMUS05.wlf" }
+map TERL18 "Canyon 1" { levelnum = 9018 next = TERL19 par = 150 music = "Music/TERMUS30.wlf" }
+map TERL19 "Canyon 2" { levelnum = 9019 next = TERL20 par = 150 music = "Music/TERMUS32.wlf" }
+map TERL20 "Canyon 3" { levelnum = 9020 next = TERL21 par = 150 music = "Music/TERMUS33.wlf" }
+map TERL21 "Sewers 1" { levelnum = 9021 next = TERL22 par = 150 music = "Music/TERMUS35.wlf" }
+map TERL22 "Sewers 2" { levelnum = 9022 next = TERL23 par = 150 music = "Music/TERMUS36.wlf" }
+map TERL23 "Forest Maze" { levelnum = 9023 next = TERL24 par = 150 music = "Music/TERMUS37.wlf" }
+map TERL24 "Deep Forest" { levelnum = 9024 next = TERL25 par = 150 music = "Music/TERMUS38.wlf" }
+map TERL25 "Rain Forest 1" { levelnum = 9025 next = TERL26 par = 150 music = "Music/TERMUS40.wlf" }
+map TERL26 "Rain Forest 2" { levelnum = 9026 next = TERL27 par = 150 music = "Music/TERMUS41.wlf" }
+map TERL27 "Dark Forest 1" { levelnum = 9027 next = TERL28 par = 150 music = "Music/TERMUS42.wlf" }
+map TERL28 "Dark Forest 2" { levelnum = 9028 next = TERL29 par = 150 music = "Music/TERMUS43.wlf" }
+map TERL29 "Dark Forest 3" { levelnum = 9029 next = TERL30 par = 150 music = "Music/TERMUS44.wlf" }
+map TERL30 "Dark Forest 4" { levelnum = 9030 next = TERL31 par = 150 music = "Music/TERMUS45.wlf" }
+map TERL31 "Castle Ruins 1" { levelnum = 9031 next = TERL32 par = 150 music = "Music/TERMUS46.wlf" }
+map TERL32 "Castle Ruins 2" { levelnum = 9032 next = TERL33 par = 150 music = "Music/TERMUS47.wlf" }
+map TERL33 "Castle Ruins 3" { levelnum = 9033 next = TERL34 par = 150 music = "Music/TERMUS48.wlf" }
+map TERL34 "Super Soldier 2" { levelnum = 9034 next = TERL35 par = 150 music = "Music/TERMUS19.wlf" }
+map TERL35 "Escape!" { levelnum = 9035 next = TERL36 par = 150 music = "Music/TERMUS49.wlf" }
+map TERL36 "The Long Way" { levelnum = 9036 next = TERL37 par = 150 music = "Music/TERMUS28.wlf" }
+map TERL37 "Mini-Shacks" { levelnum = 9037 next = TERL38 par = 150 music = "Music/TERMUS17.wlf" }
+map TERL38 "Castle Ring" { levelnum = 9038 next = TERL39 par = 150 music = "Music/TERMUS50.wlf" }
+map TERL39 "Prison Area 1" { levelnum = 9039 next = TERL40 par = 150 music = "Music/TERMUS11.wlf" }
+map TERL40 "Franz Grosse" { levelnum = 9040 next = TERL41 par = 150 music = "Music/TERMUS19.wlf" }
+map TERL41 "Castle Entrance" { levelnum = 9041 next = TERL42 par = 150 music = "Music/TERMUS03.wlf" }
+map TERL42 "Prison Area 2" { levelnum = 9042 next = TERL43 par = 150 music = "Music/TERMUS01.wlf" }
+map TERL43 "Castle Floors" { levelnum = 9043 next = TERL44 par = 150 music = "Music/TERMUS39.wlf" }
+map TERL44 "The Airport" { levelnum = 9044 next = TERL45 par = 150 music = "Music/TERMUS31.wlf" }
+map TERL45 "Military Base" { levelnum = 9045 next = TERL46 par = 150 music = "Music/TERMUS19.wlf" }
+map TERL46 "Desert Maze" { levelnum = 9046 next = TERL47 par = 150 music = "Music/TERMUS51.wlf" }
+map TERL47 "African Village" { levelnum = 9047 next = TERL48 par = 150 music = "Music/TERMUS52.wlf" }
+map TERL48 "Dig Site" { levelnum = 9048 next = TERL49 par = 150 music = "Music/TERMUS53.wlf" }
+map TERL49 "Dig Site Exit" { levelnum = 9049 next = TERL50 par = 150 music = "Music/TERMUS54.wlf" }
+map TERL50 "Entryway" { levelnum = 9050 next = TERL51 par = 150 music = "Music/TERMUS55.wlf" }
+map TERL51 "Inside Pyramid" { levelnum = 9051 next = TERL52 par = 150 music = "Music/TERMUS56.wlf" }
+map TERL52 "Mummy Chamber" { levelnum = 9052 next = TERL53 par = 150 music = "Music/TERMUS57.wlf" }
+map TERL53 "Pyramid Gateway" { levelnum = 9053 next = TERL54 par = 150 music = "Music/TERMUS58.wlf" }
+map TERL54 "Scorpion Tower" { levelnum = 9054 next = TERL55 par = 150 music = "Music/TERMUS59.wlf" }
+map TERL55 "Weirdoh Chamber" { levelnum = 9055 next = TERL56 par = 150 music = "Music/TERMUS12.wlf" }
+map TERL56 "The Mummy Lord" { levelnum = 9056 next = TERL57 par = 150 music = "Music/TERMUS19.wlf" }
+map TERL57 "Pyramid Room 6" { levelnum = 9057 next = TERL58 par = 150 music = "Music/TERMUS60.wlf" }
+map TERL58 "Pyramid Room 7" { levelnum = 9058 next = TERL59 par = 150 music = "Music/TERMUS21.wlf" }
+map TERL59 "Karl Grosse" { levelnum = 9059 next = TERL60 par = 150 music = "Music/TERMUS19.wlf" }
+map TERL60 "Volcano" { levelnum = 9060 next = EndGame1 par = 150 music = "Music/TERMUS61.wlf" }

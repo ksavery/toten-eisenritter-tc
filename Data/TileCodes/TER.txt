@@ -1,0 +1,816 @@
+// TER: map tile and object codes -> walls, doors and actors
+
+TER
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x59, 0x90-0xBD;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "TER/Wall0000", "TER/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "TER/Wall0002", "TER/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "TER/Wall0004", "TER/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "TER/Wall0006", "TER/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "TER/Wall0008", "TER/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "TER/Wall0010", "TER/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "TER/Wall0012", "TER/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "TER/Wall0014", "TER/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "TER/Wall0016", "TER/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "TER/Wall0018", "TER/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "TER/Wall0020", "TER/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "TER/Wall0022", "TER/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "TER/Wall0024", "TER/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "TER/Wall0026", "TER/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "TER/Wall0028", "TER/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "TER/Wall0030", "TER/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "TER/Wall0032", "TER/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "TER/Wall0034", "TER/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "TER/Wall0036", "TER/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "TER/Wall0038", "TER/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "TER/Wall0040", "TER/Wall0041";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "TER/Wall0042", "TER/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "TER/Wall0044", "TER/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "TER/Wall0046", "TER/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "TER/Wall0048", "TER/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "TER/Wall0050", "TER/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "TER/Wall0052", "TER/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "TER/Wall0054", "TER/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "TER/Wall0056", "TER/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "TER/Wall0058", "TER/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "TER/Wall0060", "TER/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "TER/Wall0062", "TER/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "TER/Wall0064", "TER/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "TER/Wall0066", "TER/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "TER/Wall0068", "TER/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "TER/Wall0070", "TER/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "TER/Wall0072", "TER/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "TER/Wall0074", "TER/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "TER/Wall0076", "TER/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "TER/Wall0078", "TER/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "TER/Wall0080", "TER/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "TER/Wall0082", "TER/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "TER/Wall0084", "TER/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "TER/Wall0086", "TER/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "TER/Wall0088", "TER/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "TER/Wall0090", "TER/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "TER/Wall0092", "TER/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "TER/Wall0094", "TER/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "TER/Wall0096", "TER/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "TER/Wall0098", "TER/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "TER/Wall0100", "TER/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "TER/Wall0102", "TER/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "TER/Wall0104", "TER/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "TER/Wall0106", "TER/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "TER/Wall0108", "TER/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "TER/Wall0110", "TER/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "TER/Wall0112", "TER/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "TER/Wall0114", "TER/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "TER/Wall0116", "TER/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "TER/Wall0118", "TER/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "TER/Wall0120", "TER/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "TER/Wall0122", "TER/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "TER/Wall0124", "TER/Wall0125";
+			}
+			0x40
+			{
+				Pattern = "TER/Wall0126", "TER/Wall0127";
+			}
+			0x41
+			{
+				Pattern = "TER/Wall0128", "TER/Wall0129";
+			}
+			0x42
+			{
+				Pattern = "TER/Wall0130", "TER/Wall0131";
+			}
+			0x43
+			{
+				Pattern = "TER/Wall0132", "TER/Wall0133";
+			}
+			0x44
+			{
+				Pattern = "TER/Wall0134", "TER/Wall0135";
+			}
+			0x45
+			{
+				Pattern = "TER/Wall0136", "TER/Wall0137";
+			}
+			0x46
+			{
+				Pattern = "TER/Wall0138", "TER/Wall0139";
+			}
+			0x47
+			{
+				Pattern = "TER/Wall0140", "TER/Wall0141";
+			}
+			0x48
+			{
+				Pattern = "TER/Wall0142", "TER/Wall0143";
+			}
+			0x49
+			{
+				Pattern = "TER/Wall0144", "TER/Wall0145";
+			}
+			0x4A
+			{
+				Pattern = "TER/Wall0146", "TER/Wall0147";
+			}
+			0x4B
+			{
+				Pattern = "TER/Wall0148", "TER/Wall0149";
+			}
+			0x4C
+			{
+				Pattern = "TER/Wall0150", "TER/Wall0151";
+			}
+			0x4D
+			{
+				Pattern = "TER/Wall0152", "TER/Wall0153";
+			}
+			0x4E
+			{
+				Pattern = "TER/Wall0154", "TER/Wall0155";
+			}
+			0x4F
+			{
+				Pattern = "TER/Wall0156", "TER/Wall0157";
+			}
+			0x50
+			{
+				Pattern = "TER/Wall0158", "TER/Wall0159";
+			}
+			0x51
+			{
+				Pattern = "TER/Wall0160", "TER/Wall0161";
+			}
+			0x52
+			{
+				Pattern = "TER/Wall0162", "TER/Wall0163";
+			}
+			0x53
+			{
+				Pattern = "TER/Wall0164", "TER/Wall0165";
+			}
+			0x54
+			{
+				Pattern = "TER/Wall0166", "TER/Wall0167";
+			}
+			0x55
+			{
+				Pattern = "TER/Wall0168", "TER/Wall0169";
+			}
+			0x56
+			{
+				Pattern = "TER/Wall0170", "TER/Wall0171";
+			}
+			0x57
+			{
+				Pattern = "TER/Wall0172", "TER/Wall0173";
+			}
+			0x58
+			{
+				Pattern = "TER/Wall0174", "TER/Wall0175";
+			}
+			0x59
+			{
+				Pattern = "TER/Wall0176", "TER/Wall0177";
+			}
+			// TER's SetupGameLevel (wl_game.cpp NEWTILE_OFFSET 144): codes 144-255 are walls tile - 54
+			0x90
+			{
+				Pattern = "TER/Wall0178", "TER/Wall0179";
+			}
+			0x91
+			{
+				Pattern = "TER/Wall0180", "TER/Wall0181";
+			}
+			0x92
+			{
+				Pattern = "TER/Wall0182", "TER/Wall0183";
+			}
+			0x93
+			{
+				Pattern = "TER/Wall0184", "TER/Wall0185";
+			}
+			0x94
+			{
+				Pattern = "TER/Wall0186", "TER/Wall0187";
+			}
+			0x95
+			{
+				Pattern = "TER/Wall0188", "TER/Wall0189";
+			}
+			0x96
+			{
+				Pattern = "TER/Wall0190", "TER/Wall0191";
+			}
+			0x97
+			{
+				Pattern = "TER/Wall0192", "TER/Wall0193";
+			}
+			0x98
+			{
+				Pattern = "TER/Wall0194", "TER/Wall0195";
+			}
+			0x99
+			{
+				Pattern = "TER/Wall0196", "TER/Wall0197";
+			}
+			0x9A
+			{
+				Pattern = "TER/Wall0198", "TER/Wall0199";
+			}
+			0x9B
+			{
+				Pattern = "TER/Wall0200", "TER/Wall0201";
+			}
+			0x9C
+			{
+				Pattern = "TER/Wall0202", "TER/Wall0203";
+			}
+			0x9D
+			{
+				Pattern = "TER/Wall0204", "TER/Wall0205";
+			}
+			0x9E
+			{
+				Pattern = "TER/Wall0206", "TER/Wall0207";
+			}
+			0x9F
+			{
+				Pattern = "TER/Wall0208", "TER/Wall0209";
+			}
+			0xA0
+			{
+				Pattern = "TER/Wall0210", "TER/Wall0211";
+			}
+			0xA1
+			{
+				Pattern = "TER/Wall0212", "TER/Wall0213";
+			}
+			0xA2
+			{
+				Pattern = "TER/Wall0214", "TER/Wall0215";
+			}
+			0xA3
+			{
+				Pattern = "TER/Wall0216", "TER/Wall0217";
+			}
+			0xA4
+			{
+				Pattern = "TER/Wall0218", "TER/Wall0219";
+			}
+			0xA5
+			{
+				Pattern = "TER/Wall0220", "TER/Wall0221";
+			}
+			0xA6
+			{
+				Pattern = "TER/Wall0222", "TER/Wall0223";
+			}
+			0xA7
+			{
+				Pattern = "TER/Wall0224", "TER/Wall0225";
+			}
+			0xA8
+			{
+				Pattern = "TER/Wall0226", "TER/Wall0227";
+			}
+			0xA9
+			{
+				Pattern = "TER/Wall0228", "TER/Wall0229";
+			}
+			0xAA
+			{
+				Pattern = "TER/Wall0230", "TER/Wall0231";
+			}
+			0xAB
+			{
+				Pattern = "TER/Wall0232", "TER/Wall0233";
+			}
+			0xAC
+			{
+				Pattern = "TER/Wall0234", "TER/Wall0235";
+			}
+			0xAD
+			{
+				Pattern = "TER/Wall0236", "TER/Wall0237";
+			}
+			0xAE
+			{
+				Pattern = "TER/Wall0238", "TER/Wall0239";
+			}
+			0xAF
+			{
+				Pattern = "TER/Wall0240", "TER/Wall0241";
+			}
+			0xB0
+			{
+				Pattern = "TER/Wall0242", "TER/Wall0243";
+			}
+			0xB1
+			{
+				Pattern = "TER/Wall0244", "TER/Wall0245";
+			}
+			0xB2
+			{
+				Pattern = "TER/Wall0246", "TER/Wall0247";
+			}
+			0xB3
+			{
+				Pattern = "TER/Wall0248", "TER/Wall0249";
+			}
+			0xB4
+			{
+				Pattern = "TER/Wall0250", "TER/Wall0251";
+			}
+			0xB5
+			{
+				Pattern = "TER/Wall0252", "TER/Wall0253";
+			}
+			0xB6
+			{
+				Pattern = "TER/Wall0254", "TER/Wall0255";
+			}
+			0xB7
+			{
+				Pattern = "TER/Wall0256", "TER/Wall0257";
+			}
+			0xB8
+			{
+				Pattern = "TER/Wall0258", "TER/Wall0259";
+			}
+			0xB9
+			{
+				Pattern = "TER/Wall0260", "TER/Wall0261";
+			}
+			0xBA
+			{
+				Pattern = "TER/Wall0262", "TER/Wall0263";
+			}
+			0xBB
+			{
+				Pattern = "TER/Wall0264", "TER/Wall0265";
+			}
+			0xBC
+			{
+				Pattern = "TER/Wall0266", "TER/Wall0267";
+			}
+			0xBD
+			{
+				Pattern = "TER/Wall0268", "TER/Wall0269";
+			}
+		}
+
+		Doors
+		{
+			// prjtoteisensdlsrc wl_draw.cpp: DOORWALL = PMSpriteStart-14 (278); lock = (tile-90)/2:
+			// normal +0, frame +2, elevator +4, locks 1-3 +6, lock 4 +8, lab doors +10/+12.
+			// (Floors 51-60 use the set below DOORWALL in DOS: not modelled, tile codes are global.)
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "TER/Wall0278", "TER/Wall0279";
+				Frame = "TER/Wall0280", "TER/Wall0281";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "TER/Wall0284", "TER/Wall0285";
+					Frame = "TER/Wall0280", "TER/Wall0281";
+					Flags = Door;
+				}
+
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; Pattern = "TER/Wall0286", "TER/Wall0287"; }
+				0x63 { Key = 4; Pattern = "TER/Wall0286", "TER/Wall0287"; }
+			}
+
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "TER/Wall0282", "TER/Wall0283";
+					Frame = "TER/Wall0280", "TER/Wall0281";
+					Flags = Door;
+				}
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66, 0x67;
+					Pattern = "TER/Wall0288", "TER/Wall0289";
+					Frame = "TER/Wall0280", "TER/Wall0281";
+					Flags = Door;
+				}
+				0x68 { Pattern = "TER/Wall0290", "TER/Wall0291"; }
+				0x69 { Pattern = "TER/Wall0290", "TER/Wall0291"; }
+			}
+		}
+	}
+
+	1
+	{
+		29 = "TerDogFood"; // TER heals to 200
+		47 = "TerFood"; // TER heals to 200
+		48 = "TerFirstAid"; // TER heals to 200
+		56 = "TerOneUp"; // bo_fullheal: 99 health, 25 bullets, a life, 10,000 points
+		// Statics generated from TER source (see Scripts/Custom/TerActors.zs)
+		9 = "TerStat75";
+		10 = "TerStat76";
+		11 = "TerStat77";
+		12 = "TerStat78";
+		13 = "TerStat79";
+		14 = "TerStat80";
+		15 = "TerStat81";
+		16 = "TerStat82";
+		17 = "TerStat83";
+		18 = "TerStat84";
+		71 = "TerStat48";
+		72 = "TerStat49";
+		73 = "TerStat50";
+		74 = "TerStat51";
+		75 = "TerStat52";
+		76 = "TerStat53";
+		77 = "TerStat54";
+		78 = "TerStat55";
+		79 = "TerStat56";
+		80 = "TerStat57";
+		81 = "TerStat58";
+		82 = "TerStat59";
+		83 = "TerStat60";
+		84 = "TerStat61";
+		85 = "TerStat62";
+		86 = "TerStat63";
+		87 = "TerStat64";
+		88 = "TerStat65";
+		89 = "TerStat66";
+		224 = "TerStat85";
+		225 = "TerStat86";
+		226 = "TerStat87";
+		227 = "TerStat88";
+		380 = "TerStat89";
+		381 = "TerStat90";
+		382 = "TerStat91";
+		383 = "TerStat92";
+		384 = "TerStat93";
+		385 = "TerStat94";
+		386 = "TerStat95";
+		4096 = "TerStat67";
+		4097 = "TerStat68";
+		4098 = "TerStat69";
+		4099 = "TerStat70";
+		4100 = "TerStat71";
+		4101 = "TerStat72";
+		4102 = "TerStat73";
+		4103 = "TerStat74";
+		106 = "TerExplosiveBarrel";
+		142 = "TerMummy";
+		// Mecha Storm (SpawnStand(en_mecha, tile-134): standing only, three skill tiers)
+		134 = "TerMechaStorm", 1, 0, 0;
+		135 = "TerMechaStorm", 1, 90, 0;
+		136 = "TerMechaStorm", 1, 180, 0;
+		137 = "TerMechaStorm", 1, 270, 0;
+		170 = "TerMechaStorm", 3, 0, 0;
+		171 = "TerMechaStorm", 3, 90, 0;
+		172 = "TerMechaStorm", 3, 180, 0;
+		173 = "TerMechaStorm", 3, 270, 0;
+		206 = "TerMechaStorm", 4, 0, 0;
+		207 = "TerMechaStorm", 4, 90, 0;
+		208 = "TerMechaStorm", 4, 180, 0;
+		209 = "TerMechaStorm", 4, 270, 0;
+		143 = "TerCyborg";
+		161 = "TerKarlGrosse";
+		228 = "TerHitler"; // realhitlerobj: drops the iron key
+		178 = "TerMechaHitler"; // TER KillActor drops (key on floors 5 and 34, else chaingun)
+		179 = "TerFat";
+		197 = "TerGretel";
+		260 = "TerSpaceMarine", 1, 0, 0;
+		261 = "TerSpaceMarine", 1, 90, 0;
+		262 = "TerSpaceMarine", 1, 180, 0;
+		263 = "TerSpaceMarine", 1, 270, 0;
+		264 = "TerSpaceMarine", 1, 0, 1;
+		265 = "TerSpaceMarine", 1, 90, 1;
+		266 = "TerSpaceMarine", 1, 180, 1;
+		267 = "TerSpaceMarine", 1, 270, 1;
+		268 = "TerSpaceMarine", 3, 0, 0;
+		269 = "TerSpaceMarine", 3, 90, 0;
+		270 = "TerSpaceMarine", 3, 180, 0;
+		271 = "TerSpaceMarine", 3, 270, 0;
+		272 = "TerSpaceMarine", 3, 0, 1;
+		273 = "TerSpaceMarine", 3, 90, 1;
+		274 = "TerSpaceMarine", 3, 180, 1;
+		275 = "TerSpaceMarine", 3, 270, 1;
+		276 = "TerSpaceMarine", 4, 0, 0;
+		277 = "TerSpaceMarine", 4, 90, 0;
+		278 = "TerSpaceMarine", 4, 180, 0;
+		279 = "TerSpaceMarine", 4, 270, 0;
+		280 = "TerSpaceMarine", 4, 0, 1;
+		281 = "TerSpaceMarine", 4, 90, 1;
+		282 = "TerSpaceMarine", 4, 180, 1;
+		283 = "TerSpaceMarine", 4, 270, 1;
+		284 = "TerSS2", 1, 0, 0;
+		285 = "TerSS2", 1, 90, 0;
+		286 = "TerSS2", 1, 180, 0;
+		287 = "TerSS2", 1, 270, 0;
+		288 = "TerSS2", 1, 0, 1;
+		289 = "TerSS2", 1, 90, 1;
+		290 = "TerSS2", 1, 180, 1;
+		291 = "TerSS2", 1, 270, 1;
+		292 = "TerSS2", 3, 0, 0;
+		293 = "TerSS2", 3, 90, 0;
+		294 = "TerSS2", 3, 180, 0;
+		295 = "TerSS2", 3, 270, 0;
+		296 = "TerSS2", 3, 0, 1;
+		297 = "TerSS2", 3, 90, 1;
+		298 = "TerSS2", 3, 180, 1;
+		299 = "TerSS2", 3, 270, 1;
+		300 = "TerSS2", 4, 0, 0;
+		301 = "TerSS2", 4, 90, 0;
+		302 = "TerSS2", 4, 180, 0;
+		303 = "TerSS2", 4, 270, 0;
+		304 = "TerSS2", 4, 0, 1;
+		305 = "TerSS2", 4, 90, 1;
+		306 = "TerSS2", 4, 180, 1;
+		307 = "TerSS2", 4, 270, 1;
+		308 = "TerWaffenSS", 1, 0, 0;
+		309 = "TerWaffenSS", 1, 90, 0;
+		310 = "TerWaffenSS", 1, 180, 0;
+		311 = "TerWaffenSS", 1, 270, 0;
+		312 = "TerWaffenSS", 1, 0, 1;
+		313 = "TerWaffenSS", 1, 90, 1;
+		314 = "TerWaffenSS", 1, 180, 1;
+		315 = "TerWaffenSS", 1, 270, 1;
+		316 = "TerWaffenSS", 3, 0, 0;
+		317 = "TerWaffenSS", 3, 90, 0;
+		318 = "TerWaffenSS", 3, 180, 0;
+		319 = "TerWaffenSS", 3, 270, 0;
+		320 = "TerWaffenSS", 3, 0, 1;
+		321 = "TerWaffenSS", 3, 90, 1;
+		322 = "TerWaffenSS", 3, 180, 1;
+		323 = "TerWaffenSS", 3, 270, 1;
+		324 = "TerWaffenSS", 4, 0, 0;
+		325 = "TerWaffenSS", 4, 90, 0;
+		326 = "TerWaffenSS", 4, 180, 0;
+		327 = "TerWaffenSS", 4, 270, 0;
+		328 = "TerWaffenSS", 4, 0, 1;
+		329 = "TerWaffenSS", 4, 90, 1;
+		330 = "TerWaffenSS", 4, 180, 1;
+		331 = "TerWaffenSS", 4, 270, 1;
+		332 = "TerSS3", 1, 0, 0;
+		333 = "TerSS3", 1, 90, 0;
+		334 = "TerSS3", 1, 180, 0;
+		335 = "TerSS3", 1, 270, 0;
+		336 = "TerSS3", 1, 0, 1;
+		337 = "TerSS3", 1, 90, 1;
+		338 = "TerSS3", 1, 180, 1;
+		339 = "TerSS3", 1, 270, 1;
+		340 = "TerSS3", 3, 0, 0;
+		341 = "TerSS3", 3, 90, 0;
+		342 = "TerSS3", 3, 180, 0;
+		343 = "TerSS3", 3, 270, 0;
+		344 = "TerSS3", 3, 0, 1;
+		345 = "TerSS3", 3, 90, 1;
+		346 = "TerSS3", 3, 180, 1;
+		347 = "TerSS3", 3, 270, 1;
+		348 = "TerSS3", 4, 0, 0;
+		349 = "TerSS3", 4, 90, 0;
+		350 = "TerSS3", 4, 180, 0;
+		351 = "TerSS3", 4, 270, 0;
+		352 = "TerSS3", 4, 0, 1;
+		353 = "TerSS3", 4, 90, 1;
+		354 = "TerSS3", 4, 180, 1;
+		355 = "TerSS3", 4, 270, 1;
+		356 = "TerGuard2", 1, 0, 0;
+		357 = "TerGuard2", 1, 90, 0;
+		358 = "TerGuard2", 1, 180, 0;
+		359 = "TerGuard2", 1, 270, 0;
+		360 = "TerGuard2", 3, 0, 0;
+		361 = "TerGuard2", 3, 90, 0;
+		362 = "TerGuard2", 3, 180, 0;
+		363 = "TerGuard2", 3, 270, 0;
+		364 = "TerGuard2", 4, 0, 0;
+		365 = "TerGuard2", 4, 90, 0;
+		366 = "TerGuard2", 4, 180, 0;
+		367 = "TerGuard2", 4, 270, 0;
+		368 = "TerScientist", 1, 0, 0;
+		369 = "TerScientist", 1, 90, 0;
+		370 = "TerScientist", 1, 180, 0;
+		371 = "TerScientist", 1, 270, 0;
+		372 = "TerScientist", 3, 0, 0;
+		373 = "TerScientist", 3, 90, 0;
+		374 = "TerScientist", 3, 180, 0;
+		375 = "TerScientist", 3, 270, 0;
+		376 = "TerScientist", 4, 0, 0;
+		377 = "TerScientist", 4, 90, 0;
+		378 = "TerScientist", 4, 180, 0;
+		379 = "TerScientist", 4, 270, 0;
+	}
+}

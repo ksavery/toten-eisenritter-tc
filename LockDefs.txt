@@ -1,0 +1,15 @@
+Lock 62
+{
+	TerBronzeKey
+	Message "You need the Bronze Key to open this door."
+	RemoteMessage "You need the Bronze Key to activate this object."
+	Mapcolor 180 110 40
+}
+
+Lock 63
+{
+	TerIronKey
+	Message "You need the Iron Key to open this door."
+	RemoteMessage "You need the Iron Key to activate this object."
+	Mapcolor 140 150 160
+}
